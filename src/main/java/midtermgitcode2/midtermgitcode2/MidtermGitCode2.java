@@ -11,6 +11,6 @@ package midtermgitcode2.midtermgitcode2;
 public class MidtermGitCode2 {
 
     public static void main(String[] args) {
-        System.out.println("Midterm Tst rev1");
+        System.out.println("Midterm Tst rev2");
     }
 }
